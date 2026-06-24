@@ -1,0 +1,8 @@
+[
+  {
+    "text": "The star is overrated and every playoff run proves it.",
+    "true_label": "hot_take",
+    "predicted_label": "analysis",
+    "confidence": 0.362
+  }
+]
